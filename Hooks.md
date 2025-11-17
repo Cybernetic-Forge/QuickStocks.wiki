@@ -17,6 +17,7 @@ ChestShop v3 is a classic, easy-to-use Minecraft trading plugin that lets player
 ### Manage chest-access for company jobs
 Players with access to job configurations are able to define which employees are able to manage (fill, empty) the chestshops and who not.
 By adding `/company editjob <company> <job> chestshop`, people get access for this operation.
+
 ---
 
 ## WorldGuard
