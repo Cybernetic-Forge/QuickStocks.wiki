@@ -11,6 +11,21 @@
 ---
 
 ## Events
+### CircuitBreakerTriggeredEvent
+### CompanyCreateEvent
+### CompanyEmployeeJoinEvent
+### CompanyEmployeeLeaveEvent
+### CompanyIPOEvent
+### CryptoCreateEvent
+### InstrumentBuyEvent
+### InstrumentPriceUpdateEvent
+### MarketCloseEvent
+### MarketOpenEvent
+### ShareBuyEvent (formerly InstrumentBuyEvent)
+### ShareSellEvent
+### WalletBalanceChangeEvent
+### WatchlistAddEvent
+### WatchlistRemoveEvent
 
 ---
 
