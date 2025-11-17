@@ -1,4 +1,4 @@
 ## 🏢 Company Management
 ## 📊 Market Shares
-## 💼 Wallet Management
+## 💼 Wallet/Portfolio Management
 ## 💰 Cryptocurrency System
