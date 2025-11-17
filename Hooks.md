@@ -6,6 +6,7 @@ Vault is a core Minecraft server library/plugin that acts as a bridge between di
 While QuickStocks does offer a customized option to store players money in the plugin itself, it does not integrate well with other plugins with currency. Hooking into Vault lets you redirect all earnings and losses into vault so that other economy plugins are seamlessly integrated with QuickStocks.
 
 Vault is automatically hooked into once it runs on your server.
+
 ---
 
 ## ChestShop
